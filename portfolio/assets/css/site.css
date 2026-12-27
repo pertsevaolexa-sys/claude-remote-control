@@ -260,7 +260,7 @@ button{font:inherit;color:inherit;letter-spacing:inherit;background:none;border:
 }
 
 /* One-file version: one page at a time */
-.js[data-single] main[data-page]:not([data-open]){display:none}
+.js[data-single] [data-page]:not([data-open]){display:none}
 
 /* On paper: no buttons or motion, and the addresses written out */
 @media print{
@@ -493,7 +493,7 @@ button{font:inherit;color:inherit;letter-spacing:inherit;background:none;border:
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
-.js[data-single] main[data-page]:not([data-open]){display:none}
+.js[data-single] [data-page]:not([data-open]){display:none}
 @media print{
   .nav,.back,.strip-bar,.more,.motion,.wall,.hero .actions,.skip,.btn .icon,.uk{display:none!important}
   .l{animation:none!important;transform:none!important;translate:none!important}

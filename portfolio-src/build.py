@@ -234,7 +234,8 @@ def method_line():
 
 def home_main(at):
     wall = " ".join(plain(b) for p in projects for b in p["body"])
-    return f'''<main id="main" data-page="home">
+    tag = "div" if at.single else "main"      # the one-file version has a single <main> around all its pages
+    return f'''<{tag}{"" if at.single else ' id="main"'} data-page="home">
   <section class="hero wrap" id="top">
     {hero_name()}
     <div class="cols hero-foot">
@@ -268,7 +269,7 @@ def home_main(at):
     {method_line()}
     <div class="cols"><p class="lead method-text">{rich(site["method_text"])}</p></div>
   </section>
-</main>'''
+</{tag}>'''
 
 
 # ── Case pages ──────────────────────────────────────────────────────────────────────────────────
@@ -317,7 +318,8 @@ def case_main(p, at):
   </dl></section>'''
     aside = f"<aside>{''.join(side_bits)}</aside>\n    " if side_bits else ""
     prev = f'<a class="text-link" href="{at.case(p["prev"])}" data-case="{p["prev"]["slug"]}">Previous case</a>' if p["prev"] else ""
-    return f'''<main id="{p["slug"] if at.single else "main"}" class="case" data-page="{p["slug"]}" data-title="{esc(p["title"])}">
+    tag = "div" if at.single else "main"
+    return f'''<{tag} id="{p["slug"] if at.single else "main"}" class="case" data-page="{p["slug"]}" data-title="{esc(p["title"])}">
   <header class="case-head wrap">
     <a class="back" href="{at.home("work" if at.single else p["slug"])}" data-back>{icon("left")}Back to selected work</a>
     <h1 class="fit" style="{fit(p["title"])}"><span class="t">{with_lang(p["title"])}</span></h1>
@@ -346,7 +348,7 @@ def case_main(p, at):
     <p class="more-head"><span class="label">Next case</span>{prev}</p>
     <a class="next" href="{at.case(n)}" data-case="{n["slug"]}" aria-label="Next case: {esc(n["title"])}"><span class="fit" style="{fit(n["title"])}"><span class="t">{with_lang(n["title"])}</span></span></a>
   </nav>
-</main>'''
+</{tag}>'''
 
 
 # ── Page shells ─────────────────────────────────────────────────────────────────────────────────
@@ -451,7 +453,9 @@ def single_page():
 <body>
 <div class="page" data-view="home">
 {nav(at, home=True)}
+<main id="main">
 {mains}
+</main>
 {footer()}
 </div>
 <script>

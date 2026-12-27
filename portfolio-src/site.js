@@ -7,7 +7,7 @@
   const pointer = matchMedia('(hover: hover) and (pointer: fine)').matches;
   const wide = matchMedia('(min-width: 860px)');
   const single = root.hasAttribute('data-single');
-  const pages = Object.fromEntries($$('main[data-page]').map(m => [m.dataset.page, m]));
+  const pages = Object.fromEntries($$('[data-page]').map(m => [m.dataset.page, m]));
   const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
   const EASE = 'cubic-bezier(.2,.7,.1,1)';
 
