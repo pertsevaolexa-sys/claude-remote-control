@@ -8,7 +8,7 @@ On Vercel: Add New, Project, import this repository, set **Root Directory** to `
 
 Once the site has its address, write it into `portfolio-src/content.toml` (`address = "https://..."`) and build again. From then on, a link shared on LinkedIn or WhatsApp shows the title card in `assets/share.png`, and search engines get a sitemap.
 
-`.vercelignore` keeps `cv/` off the public site, because the CV contains a phone number.
+`.vercelignore` keeps the CV and these notes off the public site.
 
 ## What is in here
 
