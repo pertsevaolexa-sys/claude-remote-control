@@ -1,0 +1,177 @@
+# Everything the portfolio says, in one place.
+# Change a line here, run `python3 build.py`, and every version of the site updates together:
+# the folder you deploy, the single-file version and PROJECTS.md.
+#
+# In the text, <i>…</i> is for titles of artworks and films, <u>…</u> is the drawn underline.
+
+[site]
+name        = "Oleksandra Pertseva"
+name_native = "Олександра Перцева"
+email       = "pertsevaolexa@gmail.com"
+linkedin    = "https://www.linkedin.com/in/oleksandra-pertseva-60574b357"
+
+# The live address, e.g. "https://example.com". While this is empty, LinkedIn and WhatsApp
+# cannot show the preview picture when somebody shares the link.
+address     = ""
+
+label        = "Communication · Cultural Sector"
+strapline    = "Editorial communication for cultural work."
+statement    = "I take research-heavy material and make it into communication people <u>turn up for</u>."
+bio          = "Press conferences, EU project deliverables, event campaigns, editorial. Finishing International Communication Management at Fontys in Eindhoven. I work in Ukrainian, Russian, English and German. My first internship, at Museum Booster in Vienna, ended with an overall grade of 10."
+question     = "Looking for a communications intern in the cultural sector?"
+availability = "Available for a paid graduation internship in the Netherlands — from September 2026."
+
+# {n} becomes the number of projects, written out.
+work_intro   = "{n} projects across museum communication, public events, cultural diplomacy, sustainability storytelling and campaign concepting. Each project opens as its own case study."
+
+method      = "Research-heavy material, made public."
+method_text = "I work with dense cultural, institutional and project material, then turn it into assets people can understand, attend and share."
+
+contact     = "Let’s work together"
+
+# Second line of PROJECTS.md; not shown on the site.
+projects_file_intro = "Communication for the cultural sector · Kyiv → Vienna → Eindhoven"
+
+
+# ── Projects, in the order they appear ─────────────────────────────────────────────────────────
+# `page` is the file name of the case page. Leave it alone once a link has been shared.
+# `slug` is the short name used in the single-file version's address.
+# Plate numbers and 01–07 are counted automatically from this order.
+
+[[project]]
+page    = "07-tabasamu-karaoke"
+slug    = "karaoke-for-a-good-cause"
+part    = "Part I — Vienna"
+client  = "Tabasamu Austria · June 2026"
+title   = "Karaoke for a Good Cause"
+summary = "A zero-budget charity night at G5 Vienna for Tabasamu Austria — 160 guests, a live band, karaoke and a donation box."
+link    = { label = "View event photos", url = "https://claudyvisions.pixieset.com/karaokeforagoodcause/" }
+body = [
+  "On 1 June 2026 our Event Marketing group ran Karaoke for a Good Cause at G5, under the U-Bahn arches in Vienna’s 19th district: a free-entry charity night for Tabasamu Austria, a non-profit that funds educational projects for children in East Africa. Karaoke, a live set by Elfsechzig, a lucky draw and a donation box at the door.",
+  "The constraint that shaped everything was money, because we had none. The whole evening ran as a zero-budget concept covered through sponsoring and partnerships. More than twenty companies contributed prizes or in-kind support (Raiffeisen Bank Austria, NEOH and many more), so every euro collected on the night went to the cause.",
+  "We aimed for 150 guests and counted around 160. With no media budget, the reach came from borrowed trust: one visual identity across poster, flyers and Instagram, carried by reposts from the band, the venue, the ÖH and Tabasamu itself.",
+]
+note = "A group project during the Event Marketing course at FHWien der WKW, Vienna. Photography by Claudy Visions."
+plates = [
+  { file = "karaoke-stage",    alt = "Guests singing karaoke on the G5 stage", caption = "Karaoke on the G5 stage." },
+  { file = "karaoke-crowd",    alt = "A full dance floor at Karaoke for a Good Cause", caption = "Around 160 guests on the night." },
+  { file = "karaoke-entrance", alt = "The event poster on an easel with balloons at the entrance", caption = "The poster at the entrance — and the Tabasamu smiley." },
+  { file = "karaoke-prizes",   alt = "Sponsored prizes with the Raiffeisen donation cheque for Tabasamu", caption = "Sponsored prizes and the Raiffeisen cheque for Tabasamu." },
+  { file = "karaoke-bar",      alt = "Spritz drinks on the bar at G5", caption = "At the G5 bar." },
+]
+
+[[project]]
+page    = "01-museum-connections"
+slug    = "museum-connections-paris"
+part    = "Part I — Vienna"
+client  = "Museum Booster · January 2026"
+title   = "Museum Connections, Paris"
+summary = "Launch communication for Museum Booster’s stand at Museum Connections in Paris: messaging, printed materials and the public introduction of the Museum Booster Academy."
+body = [
+  "Preparation for Museum Booster’s stand at Museum Connections, the museum trade fair in Paris: the messaging, the printed materials and the launch assets the Museum Booster Academy needed for its first public appearance.",
+  "The concept on the stand is called Don’t Panic. Museum leaders work under shrinking budgets and public scrutiny, and most leadership programmes sell them urgency. This one does the opposite: reassurance first, then a clear invitation into four two-day workshops in Vienna.",
+  "The visual world for the expo borrowed from art the audience already knows: Edvard Munch’s <i>The Scream</i> became the face of Don’t Panic, and a still from Bernardo Bertolucci’s <i>The Dreamers</i> — the run through the Louvre — carried the same energy onto the materials we brought to the trade fair.",
+]
+stats_label = "The Academy campaign in numbers"
+stats = [
+  { value = "9",      label = "campaign phases" },
+  { value = "4",      label = "two-day workshops" },
+  { value = "25",     label = "seats per cohort" },
+  { value = "4,500+", label = "professionals in reach" },
+]
+plates = [
+  { file = "academy-flyer",             alt = "Two-sided yellow launch flyer for the Museum Booster Academy", caption = "Launch flyer for the Museum Booster Academy." },
+  { file = "academy-stand",             alt = "The Museum Booster stand at the Museum Connections trade fair", caption = "The stand at Museum Connections, Paris, January 2026." },
+  { file = "academy-stickers-scream",   alt = "Don’t Panic sticker sheet with Edvard Munch’s The Scream", caption = "Don’t Panic sticker sheet, after Munch’s <i>The Scream</i>." },
+  { file = "academy-stickers-dreamers", alt = "Sticker sheet with the Mona Lisa and a still from The Dreamers", caption = "The second sheet — Mona Lisa, Don’t Worry, and the Louvre run from <i>The Dreamers</i>." },
+]
+
+[[project]]
+page    = "02-what-matters-platform"
+slug    = "what-matters-platform"
+part    = "Part I — Vienna"
+client  = "Future Bridge · Public events in Vienna"
+title   = "What Matters Platform"
+summary = "Registration pages, newsletters, posters and AI motion loops for public evenings around design, material culture and cultural relevance."
+body = [
+  "Registration pages, newsletters and visuals for two public evenings of a design editorial community. Future Bridge is the first event of the What Matters Platform series.",
+  "For guests who had been at Milan Design Week, the invitations went out as postcard-style emails rather than a newsletter blast. On the evenings themselves I coordinated on site and photographed the room.",
+  "The posters also ran as short motion loops, generated with AI video tools from the print designs.",
+]
+plates = [
+  { file = "future-bridge-evening",  alt = "The audience during a Future Bridge evening at Zavadski Lighting in Vienna", caption = "A Future Bridge evening at Zavadski Lighting, Vienna." },
+  { file = "future-of-glass-poster", alt = "Poster for Exploring the Future of Glass in Design, Culture and Everyday Life", caption = "Poster for the Future of Glass evening at Zavadski Lighting, Vienna." },
+  { file = "loop-future-of-glass",     video = true, alt = "Motion loop for the Future of Glass evening", caption = "Motion loop for the Future of Glass evening." },
+  { file = "loop-bespoke-glassworks",  video = true, alt = "A second motion loop, bespoke glassworks", caption = "A second loop for the same evening: bespoke glassworks." },
+  { file = "loop-signals-that-matter", video = true, alt = "Motion loop for Signals that Matter: iSaloni 2026", caption = "Motion loop for Signals that Matter: iSaloni 2026." },
+]
+
+[[project]]
+page    = "03-leleka-eurovision"
+slug    = "leleka-at-eurovision-2026"
+part    = "Part I — Vienna"
+client  = "Ukraine House Vienna"
+title   = "ЛЕЛЕКА at Eurovision 2026"
+summary = "Press conference coordination, accreditation, guest lists and on-site media support for Ukraine’s Eurovision artist in Vienna."
+body = [
+  "Press conference for Ukraine’s Eurovision artist. Media accreditation, guest lists, registration and on-site coordination. The most intense coordination work of the year.",
+]
+plates = [
+  { file = "leleka-poster",        alt = "LELÉKA event poster for the open meeting at Ukraine House Vienna", caption = "The LELÉKA event poster — Ukraine House Vienna, 11 May." },
+  { file = "leleka-audience",      alt = "LELÉKA speaking to an audience holding up phones", caption = "LELÉKA meeting the audience." },
+  { file = "leleka-camera",        alt = "Camera, shotgun microphone and laptop set up to record the event", caption = "The camera and audio setup for the stream." },
+  { file = "leleka-running-order", alt = "Oleksandra Pertseva off the floor holding the printed running order", caption = "Off the floor for a minute, running order in hand." },
+]
+
+[[project]]
+page    = "04-lumosa-sustainability"
+slug    = "sustainability-you-can-trust"
+part    = "Part II — Eindhoven"
+client  = "Lumosa · Communication plan"
+title   = "Sustainability You Can Trust"
+summary = "A positioning and communication plan for an energy-tech company ahead of its 2025 trade fairs."
+body = [
+  "The buyers, mostly municipalities in Noord-Brabant, wanted technical proof rather than warm storytelling, so the plan kept the warmth and added the evidence.",
+  "I presented it to the client, who singled out the slogan.",
+]
+note = "A Digibox project at Fontys University of Applied Sciences — this concept won in class before it went to the client."
+plates = [
+  { file = "lumosa-key-visual",   alt = "Sustainability You Can Trust, campaign key visual for Lumosa", caption = "Campaign key visual for Lumosa." },
+  { file = "lumosa-presentation", alt = "Presenting the communication plan to the client at Lumosa", caption = "Presenting the plan to the client." },
+]
+
+[[project]]
+page    = "05-conscious-toolkit"
+slug    = "the-conscious-toolkit"
+part    = "Part II — Eindhoven"
+client  = "Living Lab 040 · Eindhoven"
+title   = "The Conscious Toolkit"
+summary = "A live toolkit website translating Living Lab 040 research into AutoCAD templates and Revit models for professionals."
+link    = { label = "Open live toolkit", url = "https://theconsioustoolkit.my.canva.site" }
+body = [
+  "Living Lab 040 tests sustainable housing on an urban site in Eindhoven, and most of its research sat in dense reports.",
+  "The toolkit turns that research into AutoCAD templates and Revit models professionals can open in their own software. The site is live.",
+]
+note = "A strategy challenge from the final semester of my second year at Fontys University of Applied Sciences."
+plates = [
+  { file = "toolkit-autocad", alt = "AutoCAD templates from the Conscious Toolkit", caption = "AutoCAD templates from the toolkit." },
+  { file = "toolkit-website", alt = "The Conscious Toolkit website", caption = "The toolkit website." },
+]
+
+[[project]]
+page    = "06-tomorrows-leadership"
+slug    = "tomorrows-leadership-in-art"
+part    = "Part II — Eindhoven"
+client  = "Campaign concept with Deloitte"
+title   = "Tomorrow’s Leadership in Art"
+summary = "A campaign concept against workplace bullying among senior men at Dutch companies, framed through a travelling art exhibition and VR simulation."
+link    = { label = "Open Canva design", url = "https://www.canva.com/design/DAGHpqrmeM4/_oJ709-XSRlrMWQ8Bml5Jg/view" }
+body = [
+  "Instead of a lecture, the concept uses a travelling art exhibition with a VR simulation and workshops.",
+  "The project document positioned the campaign as a cultural intervention inside the workplace.",
+]
+note = "A project for a Social Psychology course at Fontys University of Applied Sciences, taking on workplace bullying rooted in sexism and misogyny among senior men."
+plates = [
+  { file = "leadership-key-visual", alt = "Exhibition campaign key visual for Tomorrow’s Leadership in Art", caption = "Exhibition campaign key visual." },
+  { file = "leadership-website",    alt = "The event website for Tomorrow’s Leadership in Art", caption = "The event website." },
+]
