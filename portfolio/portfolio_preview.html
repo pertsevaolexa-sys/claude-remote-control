@@ -61,6 +61,7 @@ button{font:inherit;color:inherit;letter-spacing:inherit;background:none;border:
 .note{max-width:36em;color:var(--ash);text-wrap:pretty}
 .label{color:var(--ash)}
 .lead + .note,.lead + .actions,.actions + .note{margin-top:28px}
+.nb{white-space:nowrap}
 .underline{white-space:nowrap;background:linear-gradient(currentColor,currentColor) 0 100%/100% .055em no-repeat;padding-bottom:.04em}
 
 .actions{display:flex;flex-wrap:wrap;gap:clamp(6px,2cqw,10px)}
@@ -173,7 +174,7 @@ button{font:inherit;color:inherit;letter-spacing:inherit;background:none;border:
 .prose p + p{margin-top:1.1em}
 
 .stats{padding-bottom:clamp(56px,8cqw,136px)}
-.stat{align-items:first baseline;grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding-block:18px 20px;border-top:1px solid var(--rule)}
+.stat{align-items:first baseline;grid-template-columns:minmax(0,5fr) minmax(0,6fr);padding-block:18px 20px;border-top:1px solid var(--rule)}
 .stat:last-child{border-bottom:1px solid var(--rule)}
 .stat-value{order:-1;font-size:clamp(3rem,6.4cqw,6.75rem);line-height:.95;clip-path:inset(-.1em -.2em -.1em -.2em)}
 .stat dt{font-size:clamp(1.0625rem,1.5cqw,1.4375rem);letter-spacing:-.016em}
@@ -327,6 +328,7 @@ button{font:inherit;color:inherit;letter-spacing:inherit;background:none;border:
 .note{max-width:36em;color:var(--ash);text-wrap:pretty}
 .label{color:var(--ash)}
 .lead + .note,.lead + .actions,.actions + .note{margin-top:28px}
+.nb{white-space:nowrap}
 .underline{white-space:nowrap;background:linear-gradient(currentColor,currentColor) 0 100%/100% .055em no-repeat;padding-bottom:.04em}
 .actions{display:flex;flex-wrap:wrap;gap:clamp(6px,2vw,10px)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:3.25rem;padding:0 clamp(.8rem,4.8vw,1.6rem);border:1px solid var(--ink);border-radius:99px;background:var(--ink);color:var(--paper);font-size:clamp(.875rem,4.36vw,1.0625rem);font-weight:500;line-height:1;white-space:nowrap;text-decoration:none;transition:background-color .25s,color .25s,border-color .25s}
@@ -418,7 +420,7 @@ button{font:inherit;color:inherit;letter-spacing:inherit;background:none;border:
 .prose p{text-wrap:pretty}
 .prose p + p{margin-top:1.1em}
 .stats{padding-bottom:clamp(56px,8vw,136px)}
-.stat{align-items:first baseline;grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding-block:18px 20px;border-top:1px solid var(--rule)}
+.stat{align-items:first baseline;grid-template-columns:minmax(0,5fr) minmax(0,6fr);padding-block:18px 20px;border-top:1px solid var(--rule)}
 .stat:last-child{border-bottom:1px solid var(--rule)}
 .stat-value{order:-1;font-size:clamp(3rem,6.4vw,6.75rem);line-height:.95;clip-path:inset(-.1em -.2em -.1em -.2em)}
 .stat dt{font-size:clamp(1.0625rem,1.5vw,1.4375rem);letter-spacing:-.016em}
@@ -557,7 +559,7 @@ button{font:inherit;color:inherit;letter-spacing:inherit;background:none;border:
       <ol class="rows">
       <li><a class="row cols" href="#karaoke-for-a-good-cause" data-case="karaoke-for-a-good-cause">
         <h4 class="row-title" style="--lsb:0.0360"><span class="t">Karaoke for a Good Cause</span><sup>01</sup></h4>
-        <span class="row-text"><span class="row-client">Tabasamu Austria · June 2026<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></span><span class="row-summary">A zero-budget charity night at G5 Vienna for Tabasamu Austria — 160 guests, a live band, karaoke and a donation box.</span></span>
+        <span class="row-text"><span class="row-client">Tabasamu Austria · June 2026<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></span><span class="row-summary">A <span class="nb">zero-budget</span> charity night at G5 Vienna for Tabasamu Austria — 160 guests, a live band, karaoke and a donation box.</span></span>
       </a></li>
       <li><a class="row cols" href="#museum-connections-paris" data-case="museum-connections-paris">
         <h4 class="row-title" style="--lsb:-0.0005"><span class="t">Museum Connections, Paris</span><sup>02</sup></h4>
@@ -569,7 +571,7 @@ button{font:inherit;color:inherit;letter-spacing:inherit;background:none;border:
       </a></li>
       <li><a class="row cols" href="#leleka-at-eurovision-2026" data-case="leleka-at-eurovision-2026">
         <h4 class="row-title" style="--lsb:0.0000"><span class="t"><span lang="uk">ЛЕЛЕКА</span> at Eurovision 2026</span><sup>04</sup></h4>
-        <span class="row-text"><span class="row-client">Ukraine House Vienna<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></span><span class="row-summary">Press conference coordination, accreditation, guest lists and on-site media support for Ukraine’s Eurovision artist in Vienna.</span></span>
+        <span class="row-text"><span class="row-client">Ukraine House Vienna<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></span><span class="row-summary">Press conference coordination, accreditation, guest lists and <span class="nb">on-site</span> media support for Ukraine’s Eurovision artist in Vienna.</span></span>
       </a></li>
       </ol>
     </section>
@@ -606,7 +608,7 @@ button{font:inherit;color:inherit;letter-spacing:inherit;background:none;border:
     <h1 class="fit" style="--fit:0.11279;--fitw:0.33927;--lsb:0.0360"><span class="t">Karaoke for a Good Cause</span></h1>
     <div class="cols">
       <p class="case-meta"><span>Part I — Vienna · 01</span><span>Tabasamu Austria · June 2026</span></p>
-      <p class="lead">A zero-budget charity night at G5 Vienna for Tabasamu Austria — 160 guests, a live band, karaoke and a donation box.</p>
+      <p class="lead">A <span class="nb">zero-budget</span> charity night at G5 Vienna for Tabasamu Austria — 160 guests, a live band, karaoke and a donation box.</p>
     </div>
   </header>
 
@@ -641,8 +643,8 @@ button{font:inherit;color:inherit;letter-spacing:inherit;background:none;border:
   <div class="case-body wrap cols">
     <aside><p><a class="btn btn-line" href="https://claudyvisions.pixieset.com/karaokeforagoodcause/" data-print="claudyvisions.pixieset.com/karaokeforagoodcause" target="_blank" rel="noopener">View event photos<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></p><p class="note">A group project during the Event Marketing course at FHWien der WKW, Vienna. Photography by Claudy Visions.</p></aside>
     <div class="prose">
-      <p>On 1 June 2026 our Event Marketing group ran Karaoke for a Good Cause at G5, under the U-Bahn arches in Vienna’s 19th district: a free-entry charity night for Tabasamu Austria, a non-profit that funds educational projects for children in East Africa. Karaoke, a live set by Elfsechzig, a lucky draw and a donation box at the door.</p>
-      <p>The constraint that shaped everything was money, because we had none. The whole evening ran as a zero-budget concept covered through sponsoring and partnerships. More than twenty companies contributed prizes or in-kind support (Raiffeisen Bank Austria, NEOH and many more), so every euro collected on the night went to the cause.</p>
+      <p>On 1 June 2026 our Event Marketing group ran Karaoke for a Good Cause at G5, under the <span class="nb">U-Bahn</span> arches in Vienna’s 19th district: a <span class="nb">free-entry</span> charity night for Tabasamu Austria, a <span class="nb">non-profit</span> that funds educational projects for children in East Africa. Karaoke, a live set by Elfsechzig, a lucky draw and a donation box at the door.</p>
+      <p>The constraint that shaped everything was money, because we had none. The whole evening ran as a <span class="nb">zero-budget</span> concept covered through sponsoring and partnerships. More than twenty companies contributed prizes or <span class="nb">in-kind</span> support (Raiffeisen Bank Austria, NEOH and many more), so every euro collected on the night went to the cause.</p>
       <p>We aimed for 150 guests and counted around 160. With no media budget, the reach came from borrowed trust: one visual identity across poster, flyers and Instagram, carried by reposts from the band, the venue, the ÖH and Tabasamu itself.</p>
     </div>
   </div>
@@ -690,7 +692,7 @@ button{font:inherit;color:inherit;letter-spacing:inherit;background:none;border:
   <div class="case-body wrap cols">
     <div class="prose">
       <p>Preparation for Museum Booster’s stand at Museum Connections, the museum trade fair in Paris: the messaging, the printed materials and the launch assets the Museum Booster Academy needed for its first public appearance.</p>
-      <p>The concept on the stand is called Don’t Panic. Museum leaders work under shrinking budgets and public scrutiny, and most leadership programmes sell them urgency. This one does the opposite: reassurance first, then a clear invitation into four two-day workshops in Vienna.</p>
+      <p>The concept on the stand is called Don’t Panic. Museum leaders work under shrinking budgets and public scrutiny, and most leadership programmes sell them urgency. This one does the opposite: reassurance first, then a clear invitation into four <span class="nb">two-day</span> workshops in Vienna.</p>
       <p>The visual world for the expo borrowed from art the audience already knows: Edvard Munch’s <i>The Scream</i> became the face of Don’t Panic, and a still from Bernardo Bertolucci’s <i>The Dreamers</i> — the run through the Louvre — carried the same energy onto the materials we brought to the trade fair.</p>
     </div>
   </div>
@@ -765,7 +767,7 @@ button{font:inherit;color:inherit;letter-spacing:inherit;background:none;border:
     <h1 class="fit" style="--fit:0.10077;--fitw:0.27060;--lsb:0.0000"><span class="t"><span lang="uk">ЛЕЛЕКА</span> at Eurovision 2026</span></h1>
     <div class="cols">
       <p class="case-meta"><span>Part I — Vienna · 04</span><span>Ukraine House Vienna</span></p>
-      <p class="lead">Press conference coordination, accreditation, guest lists and on-site media support for Ukraine’s Eurovision artist in Vienna.</p>
+      <p class="lead">Press conference coordination, accreditation, guest lists and <span class="nb">on-site</span> media support for Ukraine’s Eurovision artist in Vienna.</p>
     </div>
   </header>
 
@@ -795,7 +797,7 @@ button{font:inherit;color:inherit;letter-spacing:inherit;background:none;border:
 
   <div class="case-body wrap cols">
     <div class="prose">
-      <p>Press conference for Ukraine’s Eurovision artist. Media accreditation, guest lists, registration and on-site coordination. The most intense coordination work of the year.</p>
+      <p>Press conference for Ukraine’s Eurovision artist. Media accreditation, guest lists, registration and <span class="nb">on-site</span> coordination. The most intense coordination work of the year.</p>
     </div>
   </div>
 
@@ -999,8 +1001,8 @@ button{font:inherit;color:inherit;letter-spacing:inherit;background:none;border:
         const goal = on ? Math.exp(-d * d) : 0, now = l.heavy || 0, next = now + (goal - now) * .16;
         if (Math.abs(goal - next) > .004) moving = true;
         l.heavy = moving || on ? next : goal;
-        l.style.fontWeight = Math.round(400 + 260 * l.heavy);
-        l.style.translate = `${-.018 * l.heavy}em`;
+        l.style.fontWeight = Math.round(400 + 130 * l.heavy);
+        l.style.translate = `${-.009 * l.heavy}em`;
       });
       frame = moving ? requestAnimationFrame(tick) : 0;
     };
@@ -1052,7 +1054,8 @@ button{font:inherit;color:inherit;letter-spacing:inherit;background:none;border:
     const box = dark && dark.getClientRects().length ? dark.getBoundingClientRect() : null;
     if (box && box.top <= edge / 2 && box.bottom >= edge / 2) bar.dataset.tone = 'dark'; else delete bar.dataset.tone;
     let here = $('.case') && (!single || !pages.home.hasAttribute('data-open')) ? 0 : -1;
-    parts.forEach((p, i) => { if (p && p.getClientRects().length && p.getBoundingClientRect().top < innerHeight * .5) here = i; });
+    const end = scrollY + innerHeight > root.scrollHeight - 4;
+    parts.forEach((p, i) => { if (p && p.getClientRects().length && (end || p.getBoundingClientRect().top < innerHeight * .5)) here = i; });
     links.forEach((a, i) => i === here ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
   }
 

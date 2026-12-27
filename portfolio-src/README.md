@@ -8,7 +8,7 @@ It needs Python 3.11 or newer and nothing else. It writes the site, the one-file
 
 - **Text:** edit it in `content.toml`. `<i>` marks the title of a work, `<u>` the underline that draws itself.
 - **Order:** move a whole `[[project]]` block. Numbers, plate numbers and next/previous follow.
-- **Pictures:** put a WebP into `../portfolio/assets/img/`, add a line for it under `plates` in the project, run `python3 small_pictures.py` (the versions phones load), then build.
+- **Pictures:** put a WebP into `../portfolio/assets/img/`, add a line for it under `plates` in the project, run `python3 small_pictures.py` (the versions phones load; this one needs Pillow, `pip install pillow`), then build.
 - **Headlines:** `metrics.json` holds the width of every letter, which is how each title spans the page exactly. It covers all Western European letters.
 - **Opening:** the name starts in Ukrainian and turns over into English once per visit. Empty `name_native` to switch that off.
 

@@ -34,6 +34,7 @@ def rich(s):
     """Escapes text but keeps <i> for titles of works and <u> for the drawn underline."""
     s = html.escape(tidy(s), quote=False)
     s = re.sub(r"&lt;(/?)i&gt;", r"<\1i>", s)
+    s = re.sub(r"\b[\w]{1,4}-\w+", r'<span class="nb">\g<0></span>', s)  # never split U-Bahn or on-site at the hyphen
     return s.replace("&lt;u&gt;", '<span class="underline">').replace("&lt;/u&gt;", "</span>")
 
 def tidy(s):

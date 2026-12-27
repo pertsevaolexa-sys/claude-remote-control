@@ -66,8 +66,8 @@
         const goal = on ? Math.exp(-d * d) : 0, now = l.heavy || 0, next = now + (goal - now) * .16;
         if (Math.abs(goal - next) > .004) moving = true;
         l.heavy = moving || on ? next : goal;
-        l.style.fontWeight = Math.round(400 + 260 * l.heavy);
-        l.style.translate = `${-.018 * l.heavy}em`;
+        l.style.fontWeight = Math.round(400 + 130 * l.heavy);
+        l.style.translate = `${-.009 * l.heavy}em`;
       });
       frame = moving ? requestAnimationFrame(tick) : 0;
     };
@@ -119,7 +119,8 @@
     const box = dark && dark.getClientRects().length ? dark.getBoundingClientRect() : null;
     if (box && box.top <= edge / 2 && box.bottom >= edge / 2) bar.dataset.tone = 'dark'; else delete bar.dataset.tone;
     let here = $('.case') && (!single || !pages.home.hasAttribute('data-open')) ? 0 : -1;
-    parts.forEach((p, i) => { if (p && p.getClientRects().length && p.getBoundingClientRect().top < innerHeight * .5) here = i; });
+    const end = scrollY + innerHeight > root.scrollHeight - 4;
+    parts.forEach((p, i) => { if (p && p.getClientRects().length && (end || p.getBoundingClientRect().top < innerHeight * .5)) here = i; });
     links.forEach((a, i) => i === here ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
   }
 
